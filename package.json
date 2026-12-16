@@ -30,7 +30,7 @@
     "tsx": "4.22.4",
     "typescript": "5.9.3",
     "@types/node": "22.18.0",
-    "vitest": "4.1.8"
+    "vitest": "4.1.11"
   },
   "files": [
     "src",
